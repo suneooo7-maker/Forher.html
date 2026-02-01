@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine’s Day, Gowri</title>
+
+<!-- Premium Editorial Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0d0e12;
+  --text:#f4f4f6;
+  --soft:#b6b7c2;
+  --accent:#e3c4a8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html,body{
+  height:100%;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',sans-serif;
+  overflow-y:auto;
+  scroll-snap-type:y mandatory;
+}
+
+/* Cinematic letterbox */
+body::before,body::after{
+  content:"";
+  position:fixed;
+  left:0;
+  width:100%;
+  height:7vh;
+  background:#000;
+  z-index:10;
+}
+body::before{top:0;}
+body::after{bottom:0;}
+
+/* Film grain */
+.grain{
+  position:fixed;
+  inset:0;
+  background:url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity:.04;
+  pointer-events:none;
+  z-index:5;
+}
+
+section{
+  height:100vh;
+  scroll-snap-align:start;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:12vh 10vw;
+  text-align:center;
+}
+
+.content{
+  max-width:780px;
+  animation:fadeUp 1.4s ease forwards;
+}
+
+h1,h2{
+  font-family:'Playfair Display',serif;
+  font-weight:500;
+  letter-spacing:.02em;
+}
+
+h1{
+  font-size:clamp(2.6rem,5vw,4rem);
+  margin-bottom:1.4rem;
+}
+
+h2{
+  font-size:clamp(2rem,4vw,3rem);
+  margin-bottom:1rem;
+}
+
+p{
+  font-size:1.05rem;
+  font-weight:300;
+  line-height:1.9;
+  color:var(--soft);
+  margin-top:.8rem;
+}
+
+.accent{
+  color:var(--accent);
+  font-style:italic;
+}
+
+.signature{
+  margin-top:3rem;
+  font-family:'Playfair Display',serif;
+  font-size:1.1rem;
+  color:var(--text);
+}
+
+/* Easter egg heart */
+.heart{
+  font-size:.9rem;
+  opacity:0;
+  animation:heartFade 6s infinite;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(12px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes heartFade{
+  0%,70%{opacity:0;}
+  85%,100%{opacity:.6;}
+}
+
+/* Hint */
+.hint{
+  position:fixed;
+  bottom:9vh;
+  width:100%;
+  text-align:center;
+  font-size:.7rem;
+  letter-spacing:.18em;
+  color:#777;
+  z-index:20;
+}
+</style>
+</head>
+
+<body>
+<div class="grain"></div>
+
+<!-- OPENING -->
+<section>
+  <div class="content">
+    <p class="accent">A Valentine’s Note</p>
+    <h1>For Someone Truly Special</h1>
+    <p>by Suneesh</p>
+  </div>
+</section>
+
+<!-- TITLE -->
+<section>
+  <div class="content">
+    <h2>Happy Valentine’s Day,<br><span class="accent">Gowri</span></h2>
+    <p>
+      Not just a date.<br>
+      Not just a tradition.<br>
+      But a quiet reminder of us.
+    </p>
+  </div>
+</section>
+
+<!-- STORY -->
+<section>
+  <div class="content">
+    <p>
+      In a world that rushes forward,<br>
+      you became my pause.<br><br>
+      The calm between thoughts,<br>
+      the warmth behind every moment.
+    </p>
+  </div>
+</section>
+
+<!-- EASTER EGG DATE -->
+<section>
+  <div class="content">
+    <p class="accent">August 29, 2025</p>
+    <p>
+      The day everything changed,<br>
+      not loudly —<br>
+      but forever.
+    </p>
+    <div class="heart">♥</div>
+  </div>
+</section>
+
+<!-- PAUSE -->
+<section>
+  <div class="content">
+    <p class="accent">— take a moment —</p>
+  </div>
+</section>
+
+<!-- MESSAGE -->
+<section>
+  <div class="content">
+    <p>
+      This is my way of loving you.<br>
+      Thoughtful. Gentle. Intentional.<br><br>
+      No grand gestures —<br>
+      just something made only for you.
+    </p>
+  </div>
+</section>
+
+<!-- ENDING -->
+<section>
+  <div class="content">
+    <p>
+      And if love lives in the details,<br>
+      then every detail here is yours.
+    </p>
+    <div class="signature">
+      — Suneesh
+    </div>
+  </div>
+</section>
+
+<div class="hint">scroll slowly • feel everything</div>
+
+</body>
+</html>
